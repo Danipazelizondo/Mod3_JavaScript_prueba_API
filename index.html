@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Modenas (DE)</title>
+    <link rel="stylesheet" href="./assets/css/estilos.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <h1>Conversor de monedas Nacional</h1>
+    <div class="contenedor">
+        <h2>Pesos CLP</h2>
+        <input type="number" id="montoCLP" placeholder="Ingrese el monto en CLP" />
+
+        <label for="moneda">Moneda a convertir:</label>
+        <select id="moneda">
+            <option value="" disabled selected>Seleccione moneda</option>
+            <option value="dolar">Dólar (USD)</option>
+            <option value="euro">Euro (EUR)</option>
+            <option value="uf">UF</option>
+        </select>
+
+        <button id="btnBuscar">Buscar</button>
+
+        <div class="resultado" id="resultado">...</div>
+
+        
+    </div>
+    <div class="grafico-container">
+        <canvas id="grafico" width="400" height="200"></canvas>
+    </div>
+
+    <script src="./assets/js/arreglos.js"></script>
+</body>
+</html>
